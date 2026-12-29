@@ -1,0 +1,4 @@
+** Epsilon                              : 0.01
+** Geometry (1=disk,2=D-shape,3=square) : 3
+** Initial data (1=diocotron,2=vortex)  : 1
+** Seed (0=clock, else fixed)           : 1

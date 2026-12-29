@@ -1,0 +1,4 @@
+** Number of iterations per unit                       : 1000
+** Number of units                                     : 60.
+** Frequency of diagnostics                            : 0.25
+** Number of OpenMP threads (<=0: use OMP_NUM_THREADS) : 4

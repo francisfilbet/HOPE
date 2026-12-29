@@ -1,0 +1,27 @@
+** Number of points in x           : 351
+** Minimum value of x              : -24.1
+** Maximum value of x              : +24.1
+** Number of points in y           : 351
+** Minimum value of y              : -24.1
+** Maximum value of y              : +24.1
+** Number of points in z           : 2
+** Minimum value of z              : 0
+** Maximum value of z              : 1
+********************************************
+** Number of points in vx          : 2
+** Minimum value of vx             : -1
+** Maximum value of vx             : +1
+** Number of points in vy          : 2
+** Minimum value of vy             : -1
+** Maximum value of vy             : +1
+** Number of points in vz          : 2
+** Minimum value of vz             : -1
+** Maximum value of vz             : 1
+********************************************
+**  Parameters for the rectangular domain
+********************************************
+** Min x                           : -24
+** Max x                           : +24.
+** Min y                           : -24
+** Max y                           : +24
+ 

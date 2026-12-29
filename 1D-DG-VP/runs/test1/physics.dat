@@ -1,0 +1,3 @@
+** Quasineutral parameter                              : 1.
+** Amplitude of perturbation of the density            : 0.01
+** Initial data (0=Landau,1=two-stream,2=bump-on-tail) : 1

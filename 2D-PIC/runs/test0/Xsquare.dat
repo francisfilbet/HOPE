@@ -1,0 +1,26 @@
+** Number of points in x           : 201
+** Minimum value of x              : -26.
+** Maximum value of x              : +26.
+** Number of points in y           : 201
+** Minimum value of y              : -26.
+** Maximum value of y              : +26.
+** Number of points in z           : 2
+** Minimum value of z              : 0
+** Maximum value of z              : 1
+********************************************
+** Number of points in vx          : 20
+** Minimum value of vx             : -2
+** Maximum value of vx             : +2
+** Number of points in vy          : 10
+** Minimum value of vy             : -2
+** Maximum value of vy             : +2
+** Number of points in vz          : 2
+** Minimum value of vz             : -2
+** Maximum value of vz             : +2
+********************************************
+**  Parameters for the square domain
+********************************************
+** Min x                           : -25.
+** Max x                           : +25.
+** Min y                           : -25.
+** Max y                           : +25.

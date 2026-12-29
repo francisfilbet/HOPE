@@ -1,0 +1,27 @@
+** Number of points in x           : 257
+** Minimum value of x              : 0.00
+** Maximum value of x              : 12.
+** Number of points in y           : 257
+** Minimum value of y              : 0
+** Maximum value of y              : 6.28318530717959
+** Number of points in z           : 2
+** Minimum value of z              : 0
+** Maximum value of z              : 1
+********************************************
+** Number of points in vx          : 2
+** Minimum value of vx             : -1
+** Maximum value of vx             : +1
+** Number of points in vy          : 2
+** Minimum value of vy             : -1
+** Maximum value of vy             : +1
+** Number of points in vz          : 2
+** Minimum value of vz             : -1
+** Maximum value of vz             : 1
+********************************************
+**  Parameters for the rectangular domain
+********************************************
+** Min x                           : 0
+** Max x                           : 12.
+** Min y                           : 0
+** Max y                           : 6.28318530717959
+ 
